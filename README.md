@@ -20,12 +20,3 @@ Descriptive Statistics · Probability Distributions · Standard Deviation · Z-S
 ## Dataset
 Historical IPL ball-by-ball and match-level data. Raw CSV files are not included in this repository.
 
-## Progress
-- [x] Dataset exploration and validation
-- [x] Batting innings-level aggregation
-- [ ] Batting and bowling metrics
-- [ ] Consistency analysis
-- [ ] Statistical comparisons
-- [ ] Player scouting insights
-
-**Status:** Data exploration and preparation.
