@@ -170,7 +170,7 @@ Execute the notebook cells in order, ensuring the dataset paths are configured c
 
 **Rutv Parikh**
 
-B.Tech Computer Science Student
+
 
 [GitHub Profile](https://github.com/rsparikh157)
 
